@@ -91,6 +91,3 @@ with open('money_predictor.pickle', 'rb') as file:
 ```
 
 ---
-
-## 👤 Author
-- **Dhanith Randula** - [GitHub](https://github.com/Dhanith-Randula)
